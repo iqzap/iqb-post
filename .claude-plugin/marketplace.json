@@ -1,0 +1,13 @@
+{
+  "name": "iqb",
+  "owner": { "name": "iqzap" },
+  "description": "Skills for making and scheduling Instagram posts",
+  "plugins": [
+    {
+      "name": "iqb-post",
+      "source": "./iqb-post",
+      "description": "Instagram posts and carousels from idea to schedule",
+      "category": "productivity"
+    }
+  ]
+}
