@@ -30,17 +30,17 @@ Claude Code dan Codex butuh [Node.js](https://nodejs.org) 18 atau lebih baru, da
 claude plugin marketplace add iqzap/iqb-post
 ```
 ```bash
-claude plugin install iqb-post@iqb
+claude plugin install iqb@iqb
 ```
 
-Buka sesi baru. Tinggal bilang maumu apa, atau panggil skillnya: `/iqb-post:iqb-post-init`.
+Buka sesi baru. Tinggal bilang maumu apa, atau panggil skillnya: `/iqb:post-init`.
 
 Memperbarui:
 ```bash
 claude plugin marketplace update iqb
 ```
 ```bash
-claude plugin update iqb-post@iqb
+claude plugin update iqb@iqb
 ```
 
 ### Codex
@@ -49,12 +49,12 @@ claude plugin update iqb-post@iqb
 codex plugin marketplace add iqzap/iqb-post
 ```
 ```bash
-codex plugin add iqb-post@iqb
+codex plugin add iqb@iqb
 ```
 
 Buka sesi baru dan **sebut nama skillnya**, karena Codex hanya melihat nama skill, bukan isinya:
 
-> Pakai $iqb-post:iqb-post-design, bikin carousel soal…
+> Pakai $iqb:post-design, bikin carousel soal…
 
 Saat membuat PNG, Codex minta izin menjalankan satu perintah di luar sandbox. Izinkan: perintah itu membuka browser tersembunyi di komputermu sendiri. Kalau tidak mau, buka `post.html` lalu tekan **Export PNG**.
 
@@ -63,7 +63,7 @@ Memperbarui:
 codex plugin marketplace upgrade iqb
 ```
 ```bash
-codex plugin add iqb-post@iqb
+codex plugin add iqb@iqb
 ```
 
 ### claude.ai dan Claude desktop
@@ -82,7 +82,7 @@ Di paket Team dan Enterprise, owner mungkin harus mengizinkan unggahan dulu.
 
 ### Tebar, untuk jadwal
 
-Hanya dibutuhkan `iqb-post-schedule`. Tebar perlu paket berbayar atau masa trial.
+Hanya dibutuhkan `post-schedule`. Tebar perlu paket berbayar atau masa trial.
 
 1. Tambahkan custom connector dengan alamat `https://api.tebar.app/mcp`.
 2. Login ke Tebar di sana, dan sambungkan akun Instagram kamu di Tebar.
@@ -110,14 +110,15 @@ Boleh langsung lompat: "Langsung bikin carousel 5 slide soal X" juga bisa.
 
 | Skill | Yang dikerjakan | Yang kamu dapat |
 |---|---|---|
-| `iqb-post-init` | Membaca website, post lama, atau fotomu, dan hanya menanyakan yang kurang | Brand guideline: warna, font, gaya bicara, klaim yang boleh dan dilarang |
-| `iqb-post-research` | Mengecek Google Trends, Threads, web, dan screenshot darimu | 5 sampai 8 ide dengan hook, sumber, dan tanggal |
-| `iqb-post-brainstorming` | Bertanya sampai tujuan, audiens, sudut, bukti, hook, dan ajakan jelas | Konsep yang kamu setujui sebelum didesain |
-| `iqb-post-design` | Menulis slide dan caption, memakai 15 template siap pakai | HTML yang bisa diedit, PNG, dan caption |
-| `iqb-post-template` | Membuat layout baru dari deskripsi atau screenshot | Template yang tersimpan di brand kamu |
-| `iqb-post-schedule` | Menjadwalkan, menggeser, atau membatalkan lewat Tebar | Post terjadwal, setelah kamu bilang ya |
+| `post-init` | Membaca website, post lama, atau fotomu, dan hanya menanyakan yang kurang | Brand guideline: warna, font, gaya bicara, klaim yang boleh dan dilarang |
+| `post-research` | Mengecek Google Trends, Threads, web, dan screenshot darimu | 5 sampai 8 ide dengan hook, sumber, dan tanggal |
+| `post-brainstorming` | Bertanya sampai tujuan, audiens, sudut, bukti, hook, dan ajakan jelas | Konsep yang kamu setujui sebelum didesain |
+| `post-design` | Menulis slide dan caption, memakai 15 template siap pakai | HTML yang bisa diedit, PNG, dan caption |
+| `post-template` | Membuat layout baru dari deskripsi atau screenshot | Template yang tersimpan di brand kamu |
+| `post-schedule` | Menjadwalkan, menggeser, atau membatalkan lewat Tebar | Post terjadwal, setelah kamu bilang ya |
 
 Perlu tahu:
+- **Nama**: Claude Code dan Codex menambah nama plugin di depan, jadi yang terlihat `iqb:post-design`. ZIP satuan di `zip/` namanya `iqb-post-design` dan seterusnya.
 - **Bahasa**: Indonesia secara default. Minta bahasa Inggris, maka slide, caption, dan editor ikut berganti.
 - **Fakta**: skill dilarang mengarang harga, testimoni, atau khasiat. Tetap baca setiap post sebelum tayang.
 - **Instagram** tidak bisa dibuka tanpa login, jadi kirim screenshot post yang mau dijadikan referensi.
@@ -149,14 +150,14 @@ ide.md                              ide tersimpan, kalau Tebar tidak tersambung
 kalender.html                       kalender, kalau diekspor untuk dibagikan
 ```
 
-**Chat web** melupakan file di chat berikutnya. Karena itu `iqb-post-init` juga memberi `iqb-brand-<nama>.zip`: unggah dengan cara yang sama seperti skillnya, maka semua chat baru mengenal brand kamu. Jangan melampirkan `guideline.html` ke Project, karena fotonya memenuhi memori chat.
+**Chat web** melupakan file di chat berikutnya. Karena itu `post-init` juga memberi `iqb-brand-<nama>.zip`: unggah dengan cara yang sama seperti skillnya, maka semua chat baru mengenal brand kamu. Jangan melampirkan `guideline.html` ke Project, karena fotonya memenuhi memori chat.
 
 ## Kalau ada masalah
 
 | Yang terlihat | Solusinya |
 |---|---|
 | AI tidak memakai skillnya | Buka sesi baru, dan sebut nama skillnya |
-| "No brand guideline found" | Buka AI di folder yang berisi `brand/`, atau jalankan `iqb-post-init` |
+| "No brand guideline found" | Buka AI di folder yang berisi `brand/`, atau jalankan `post-init` |
 | PNG tidak jadi | Buka `post.html` lalu tekan **Export PNG** |
 | `SANDBOX_BLOCKED` di Codex | Izinkan perintahnya saat ditanya |
 | "Penyimpanan otomatis berhenti" di editor | Minta AI membuka editornya lagi |

@@ -1,5 +1,5 @@
 ---
-name: iqb-post-design
+name: post-design
 description: Turn an approved concept into a finished Instagram post or carousel (1080x1350, up to 10 slides) - slide texts, caption, an HTML file the user can edit in the browser, and PNG images, built from 15 ready templates in the brand's colors and fonts. Use when the user wants a post, carousel, slide or caption made or changed ("bikin postingan", "bikin carousel", "desain feed", "ubah slide 3", "export PNG", "hapus background foto"), or to open the post editor or content calendar.
 ---
 
@@ -9,8 +9,8 @@ Read `references/basics.md` first, and `references/templates.md` before choosing
 
 ## 1. Know what to make
 You need the brand guideline and a concept: goal, audience, one message, outline, call to action.
-- No guideline: run iqb-post-init first. In a hurry: ask for name, handle, main color and logo, and make a minimal one.
-- No concept, or only a topic: use iqb-post-brainstorming. If the user says "langsung bikin saja", propose the outline in five lines, and continue without waiting.
+- No guideline: run post-init first. In a hurry: ask for name, handle, main color and logo, and make a minimal one.
+- No concept, or only a topic: use post-brainstorming. If the user says "langsung bikin saja", propose the outline in five lines, and continue without waiting.
 
 `node scripts/iqb.mjs list <project>` shows brands and posts. `read` the guideline. In a web chat, an installed `iqb-brand-*` skill holds it; pass its path as `"brand"`.
 
@@ -30,7 +30,7 @@ Facts and claims: see "Facts" in basics. Check every sentence against `claimsFor
 - Needs a photo you don't have? Ask for it, or choose `teks`, `poin`, `data` or `tweet`. Never leave a photo empty and never use someone else's photo from the web.
 - `cutout`, `pita` and `penutup` need photos without background: `references/cutout.md`.
 - Look at each photo before placing it. For portraits keep the face out of the text area.
-- The 15 built-in templates are the default. Make a new one only when asked (iqb-post-template). Custom templates of the brand can be used by id.
+- The 15 built-in templates are the default. Make a new one only when asked (post-template). Custom templates of the brand can be used by id.
 
 ## 4. Create
 
@@ -66,7 +66,7 @@ Desktop: `node scripts/iqb.mjs open <project> posts/<id>/post.html`. The editor 
 
 Web: give post.html, the PNGs and the caption. Say once: changes in the HTML are kept with "Simpan HTML", and "Export PNG" makes the images again.
 
-Show the images and the caption, name any assumption, and ask what to change. When the user is happy, set `node scripts/iqb.mjs plan <post.html> --status siap` and mention that iqb-post-schedule can schedule it.
+Show the images and the caption, name any assumption, and ask what to change. When the user is happy, set `node scripts/iqb.mjs plan <post.html> --status siap` and mention that post-schedule can schedule it.
 
 ## Changing a post
 `read` it, change the `post` object, and send `{ "rev": …, "post": { … } }` with the same `id` through `post`. Keep slide ids and photo names as they are; they refer to photos already inside the file. Export again.

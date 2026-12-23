@@ -31,17 +31,17 @@ Claude Code and Codex need [Node.js](https://nodejs.org) 18 or newer, and Chrome
 claude plugin marketplace add iqzap/iqb-post
 ```
 ```bash
-claude plugin install iqb-post@iqb
+claude plugin install iqb@iqb
 ```
 
-Start a new session. Just describe what you want, or call a skill by name: `/iqb-post:iqb-post-init`.
+Start a new session. Just describe what you want, or call a skill by name: `/iqb:post-init`.
 
 Update later:
 ```bash
 claude plugin marketplace update iqb
 ```
 ```bash
-claude plugin update iqb-post@iqb
+claude plugin update iqb@iqb
 ```
 
 ### Codex
@@ -50,12 +50,12 @@ claude plugin update iqb-post@iqb
 codex plugin marketplace add iqzap/iqb-post
 ```
 ```bash
-codex plugin add iqb-post@iqb
+codex plugin add iqb@iqb
 ```
 
 Start a new session and **name the skill**, because Codex sees only skill names, not what they do:
 
-> Use $iqb-post:iqb-post-design to make a carousel about…
+> Use $iqb:post-design to make a carousel about…
 
 When making PNGs, Codex asks to run one command outside its sandbox. Approve it: it starts a hidden browser on your own computer. If you decline, open `post.html` and press **Export PNG** instead.
 
@@ -64,7 +64,7 @@ Update later:
 codex plugin marketplace upgrade iqb
 ```
 ```bash
-codex plugin add iqb-post@iqb
+codex plugin add iqb@iqb
 ```
 
 ### claude.ai and Claude desktop
@@ -83,7 +83,7 @@ On Team and Enterprise plans an owner may have to allow uploads first.
 
 ### Tebar, for scheduling
 
-Only `iqb-post-schedule` needs it. Tebar requires a paid plan or trial.
+Only `post-schedule` needs it. Tebar requires a paid plan or trial.
 
 1. Add a custom connector with the address `https://api.tebar.app/mcp`.
 2. Sign in to Tebar there, and connect your Instagram account in Tebar.
@@ -111,14 +111,15 @@ You can skip steps: "Just make a 5-slide carousel about X" works too.
 
 | Skill | What it does | What you get |
 |---|---|---|
-| `iqb-post-init` | Reads your website, old posts or photos and asks only what is missing | A brand guideline: colors, fonts, tone, allowed and forbidden claims |
-| `iqb-post-research` | Checks Google Trends, Threads, the web, and screenshots you send | 5 to 8 ideas with hooks, sources and dates |
-| `iqb-post-brainstorming` | Asks until goal, audience, angle, proof, hook and call to action are clear | A concept you approve before anything is designed |
-| `iqb-post-design` | Writes slides and caption, using 15 ready templates | Editable HTML, PNGs and a caption |
-| `iqb-post-template` | Builds a new layout from a description or screenshot | A template saved with your brand |
-| `iqb-post-schedule` | Schedules, moves or cancels through Tebar | A scheduled post, after your yes |
+| `post-init` | Reads your website, old posts or photos and asks only what is missing | A brand guideline: colors, fonts, tone, allowed and forbidden claims |
+| `post-research` | Checks Google Trends, Threads, the web, and screenshots you send | 5 to 8 ideas with hooks, sources and dates |
+| `post-brainstorming` | Asks until goal, audience, angle, proof, hook and call to action are clear | A concept you approve before anything is designed |
+| `post-design` | Writes slides and caption, using 15 ready templates | Editable HTML, PNGs and a caption |
+| `post-template` | Builds a new layout from a description or screenshot | A template saved with your brand |
+| `post-schedule` | Schedules, moves or cancels through Tebar | A scheduled post, after your yes |
 
 Good to know:
+- **Names**: Claude Code and Codex put the plugin name in front, so you see `iqb:post-design`. The single ZIPs in `zip/` are called `iqb-post-design` and so on.
 - **Language**: Indonesian by default. Ask for English and the slides, caption and editor switch.
 - **Facts**: the skills are told never to invent prices, testimonials or health effects. Still read every post before it goes out.
 - **Instagram** can't be opened without login, so send screenshots of posts you want as reference.
@@ -150,14 +151,14 @@ ide.md                              saved ideas, if Tebar isn't connected
 kalender.html                       the calendar, when exported to share
 ```
 
-**Web chats** forget files between chats. `iqb-post-init` therefore also gives you `iqb-brand-<name>.zip`: upload it the same way as the skills, and every new chat knows your brand. Don't attach `guideline.html` to a Project, because its photos fill the chat's memory.
+**Web chats** forget files between chats. `post-init` therefore also gives you `iqb-brand-<name>.zip`: upload it the same way as the skills, and every new chat knows your brand. Don't attach `guideline.html` to a Project, because its photos fill the chat's memory.
 
 ## Problems
 
 | What you see | What to do |
 |---|---|
 | The AI doesn't use the skills | Start a new session, and name the skill |
-| "No brand guideline found" | Open the AI in the folder that contains `brand/`, or run `iqb-post-init` |
+| "No brand guideline found" | Open the AI in the folder that contains `brand/`, or run `post-init` |
 | No PNGs were made | Open `post.html` and press **Export PNG** |
 | `SANDBOX_BLOCKED` in Codex | Approve the command when asked |
 | "Autosave stopped" in the editor | Ask the AI to open the editor again |

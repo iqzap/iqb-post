@@ -1,5 +1,5 @@
 ---
-name: iqb-post-schedule
+name: post-schedule
 description: Schedule, move or cancel finished posts through the Tebar connector (tebar.app), always after showing images, caption, account and time and getting a yes, and keep the content calendar in step. Use when the user wants to schedule, publish or plan posts ("jadwalkan postingan", "upload ke Instagram", "posting besok jam 7", "geser jadwal", "batalin jadwal", "lihat kalender konten").
 ---
 

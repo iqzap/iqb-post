@@ -1,5 +1,5 @@
 ---
-name: iqb-post-research
+name: post-research
 description: Research what is trending right now on Google Trends, Threads, Instagram and the web, and turn what fits the brand into post ideas with hooks, each with source and date. Use when the user wants content ideas, trends, hooks, a content plan or competitor inspiration ("cari ide konten", "lagi rame apa", "riset tren", "ide postingan minggu ini", "bikin hook"), or asks what to post.
 ---
 
@@ -50,4 +50,4 @@ After the user picks, or asks to keep them:
 - Tebar connected: `list_ideas` first to avoid doubles, then `create_idea` per chosen idea. Ask before writing there the first time.
 - Otherwise append to `<project>/ide.md`, newest on top, same format with today's date and the brand. In a web chat, give that file.
 
-Next step: iqb-post-brainstorming with the chosen idea.
+Next step: post-brainstorming with the chosen idea.

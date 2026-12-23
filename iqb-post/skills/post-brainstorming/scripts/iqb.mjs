@@ -135,7 +135,7 @@ async function findBrands(project) {
 async function loadBrand(project, wanted) {
   if (wanted?.endsWith('.html')) return load(path.resolve(wanted));
   const all = await Promise.all((await findBrands(project)).map(load));
-  if (!all.length) stop('No brand guideline found. Run iqb-post-init first, or pass "brand": "path/to/guideline.html".');
+  if (!all.length) stop('No brand guideline found. Run the init skill first, or pass "brand": "path/to/guideline.html".');
   if (!wanted && all.length > 1) stop(`Several brands found. Set "brand" to one of: ${all.map((b) => b.data.brand.id).join(', ')}`);
   return (wanted ? all.find((b) => b.data.brand.id === wanted) : all[0]) ?? stop(`Brand "${wanted}" not found. Available: ${all.map((b) => b.data.brand.id).join(', ')}`);
 }

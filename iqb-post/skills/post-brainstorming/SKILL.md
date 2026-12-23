@@ -1,6 +1,6 @@
 ---
-name: iqb-post-brainstorming
-description: Work out the concept of one Instagram post or carousel by asking the user questions until goal, audience, angle, hook, slide outline and call to action are clear, then get approval before anything is designed. Use when the user has a topic or a vague idea ("mau bikin konten tentang…", "bantu mikirin konsep", "brainstorm postingan", "ini bagusnya diangkat gimana"), or before iqb-post-design when there is no approved concept.
+name: post-brainstorming
+description: Work out the concept of one Instagram post or carousel by asking the user questions until goal, audience, angle, hook, slide outline and call to action are clear, then get approval before anything is designed. Use when the user has a topic or a vague idea ("mau bikin konten tentang…", "bantu mikirin konsep", "brainstorm postingan", "ini bagusnya diangkat gimana"), or before post-design when there is no approved concept.
 ---
 
 # Brainstorm the concept
@@ -41,4 +41,4 @@ Usually 5 to 7 slides; a single image if the message fits in one sentence. Each 
 
 Ask for approval of exactly this. Change it until the user says yes. Don't design, write captions or build files before that.
 
-After yes: continue with iqb-post-design, which gets this concept as it is. If the user wants to stop here, save it in `<project>/ide.md` under the idea.
+After yes: continue with post-design, which gets this concept as it is. If the user wants to stop here, save it in `<project>/ide.md` under the idea.

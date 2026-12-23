@@ -1,5 +1,5 @@
 ---
-name: iqb-post-init
+name: post-init
 description: Set up a brand for Instagram content. Runs a short interview and makes one brand guideline HTML with logo, colors, fonts, handle, product photos, audience, tone of voice, sample captions and allowed or forbidden claims, which the other iqb-post skills read. Use when the user wants to set up, change or add a brand ("bikin brand guideline", "atur brand", "mulai iqb-post", "brand baru", "ganti warna brand"), or when another iqb-post skill finds no guideline.
 ---
 
@@ -76,4 +76,4 @@ node scripts/iqb.mjs pack-brand brand/<id>/guideline.html <output folder>
 ```
 This makes `iqb-brand-<id>.zip`, a small skill the user uploads next to the iqb-post skills. Don't tell them to attach guideline.html to a project: with its photos inside it fills the whole context.
 
-Say in two or three lines what you assumed, and ask what is wrong. Then suggest one next step: ideas (iqb-post-research) or a first post (iqb-post-brainstorming).
+Say in two or three lines what you assumed, and ask what is wrong. Then suggest one next step: ideas (post-research) or a first post (post-brainstorming).

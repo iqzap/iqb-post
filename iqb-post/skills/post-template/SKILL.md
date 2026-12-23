@@ -1,5 +1,5 @@
 ---
-name: iqb-post-template
+name: post-template
 description: Make a new reusable slide template (HTML and CSS, 1080x1350) for a brand from a description, screenshot or reference post, test it with short and long text, and save it with the brand for later posts. Use only when the user asks for a new layout or template ("bikin template baru", "tiru layout ini", "template kayak gini"), not for ordinary posts, which use the 15 built-in templates.
 ---
 
