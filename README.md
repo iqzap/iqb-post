@@ -2,13 +2,13 @@
 
 [Bahasa Indonesia](README.id.md)
 
-Six skills that let Claude, Codex or ChatGPT make Instagram posts with you, from idea to schedule. They run on the AI subscription you already have, with no extra API to buy. Posts come out as PNGs (1080x1350, up to 10 slides) and as an HTML file you can edit in the browser.
+Seven skills that let Claude, Codex or ChatGPT make Instagram posts with you, from idea to schedule. They run on the AI subscription you already have, with no extra API to buy. Posts come out as PNGs (1080x1350, up to 10 slides) and as an HTML file you can edit in the browser.
 
 ![A carousel made from one message, a logo and two photos](docs/carousel.jpg)
 
 - [Install](#install)
 - [First post](#first-post)
-- [The six skills](#the-six-skills)
+- [The seven skills](#the-seven-skills)
 - [Editing in the browser](#editing-in-the-browser)
 - [Where files go](#where-files-go)
 - [Problems](#problems)
@@ -96,6 +96,8 @@ Then run `/mcp` in a session to sign in.
 
 ## First post
 
+Lost? Run `/iqb:help` in Claude Code, `$iqb:help` in Codex, or ask "cara pakai iqb?".
+
 Put your logo and product photos in a folder and open Claude Code or Codex there. In a web chat, attach them to the message. Then:
 
 1. **Set up the brand, once.** "Make a brand guideline for Etawasul. Logo and photos are in the folder `bahan`."
@@ -107,10 +109,11 @@ Put your logo and product photos in a folder and open Claude Code or Codex there
 
 You can skip steps: "Just make a 5-slide carousel about X" works too.
 
-## The six skills
+## The seven skills
 
 | Skill | What it does | What you get |
 |---|---|---|
+| `help` | Explains in simple Indonesian how everything works | A short guide and your next step |
 | `post-init` | Reads your website, old posts or photos and asks only what is missing | A brand guideline: colors, fonts, tone, allowed and forbidden claims |
 | `post-research` | Checks Google Trends, Threads, the web, and screenshots you send | 5 to 8 ideas with hooks, sources and dates |
 | `post-brainstorming` | Asks until goal, audience, angle, proof, hook and call to action are clear | A concept you approve before anything is designed |

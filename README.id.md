@@ -2,13 +2,13 @@
 
 [English](README.md)
 
-Enam skill supaya Claude, Codex, atau ChatGPT bisa bikin postingan Instagram bareng kamu, dari ide sampai jadwal. Jalan di langganan AI yang sudah kamu punya, tanpa beli API tambahan. Hasilnya PNG (1080x1350, maksimal 10 slide) dan file HTML yang bisa diedit di browser.
+Tujuh skill supaya Claude, Codex, atau ChatGPT bisa bikin postingan Instagram bareng kamu, dari ide sampai jadwal. Jalan di langganan AI yang sudah kamu punya, tanpa beli API tambahan. Hasilnya PNG (1080x1350, maksimal 10 slide) dan file HTML yang bisa diedit di browser.
 
 ![Carousel dari satu pesan, satu logo, dan dua foto](docs/carousel.jpg)
 
 - [Pasang](#pasang)
 - [Postingan pertama](#postingan-pertama)
-- [Enam skill](#enam-skill)
+- [Tujuh skill](#tujuh-skill)
 - [Edit di browser](#edit-di-browser)
 - [Letak file](#letak-file)
 - [Kalau ada masalah](#kalau-ada-masalah)
@@ -95,6 +95,8 @@ Lalu jalankan `/mcp` di dalam sesi untuk login.
 
 ## Postingan pertama
 
+Bingung? Ketik `/iqb:help` di Claude Code, `$iqb:help` di Codex, atau tanya "cara pakai iqb?".
+
 Taruh logo dan foto produk di satu folder, lalu buka Claude Code atau Codex di folder itu. Di chat web, lampirkan ke pesan. Lalu:
 
 1. **Atur brand, sekali saja.** "Bikin brand guideline untuk Etawasul. Logo dan foto ada di folder `bahan`."
@@ -106,10 +108,11 @@ Taruh logo dan foto produk di satu folder, lalu buka Claude Code atau Codex di f
 
 Boleh langsung lompat: "Langsung bikin carousel 5 slide soal X" juga bisa.
 
-## Enam skill
+## Tujuh skill
 
 | Skill | Yang dikerjakan | Yang kamu dapat |
 |---|---|---|
+| `help` | Menjelaskan cara pakai semuanya dengan bahasa sederhana | Panduan singkat dan langkah kamu berikutnya |
 | `post-init` | Membaca website, post lama, atau fotomu, dan hanya menanyakan yang kurang | Brand guideline: warna, font, gaya bicara, klaim yang boleh dan dilarang |
 | `post-research` | Mengecek Google Trends, Threads, web, dan screenshot darimu | 5 sampai 8 ide dengan hook, sumber, dan tanggal |
 | `post-brainstorming` | Bertanya sampai tujuan, audiens, sudut, bukti, hook, dan ajakan jelas | Konsep yang kamu setujui sebelum didesain |
