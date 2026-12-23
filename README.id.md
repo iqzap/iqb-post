@@ -22,7 +22,7 @@ Tujuh skill supaya Claude, Codex, atau ChatGPT bisa bikin postingan Instagram ba
 | claude.ai atau aplikasi desktop Claude | [Unggah ZIP](#claudeai-dan-claude-desktop) | Belum |
 | ChatGPT | [Unggah ZIP](#chatgpt) | Belum |
 
-Claude Code dan Codex butuh [Node.js](https://nodejs.org) 18 atau lebih baru, dan Chrome, Edge, Brave, Chromium, atau Firefox untuk membuat PNG. Repo ini privat, jadi akun GitHub kamu harus punya akses. Untuk yang tidak punya akses, kirim saja ZIP-nya.
+Claude Code dan Codex butuh [Node.js](https://nodejs.org) 18 atau lebih baru, dan Chrome, Edge, Brave, Chromium, atau Firefox untuk membuat PNG. Tidak perlu akun GitHub.
 
 ### Claude Code
 

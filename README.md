@@ -23,7 +23,7 @@ Seven skills that let Claude, Codex or ChatGPT make Instagram posts with you, fr
 | claude.ai or the Claude desktop app | [Upload a ZIP](#claudeai-and-claude-desktop) | Not yet |
 | ChatGPT | [Upload a ZIP](#chatgpt) | Not yet |
 
-Claude Code and Codex need [Node.js](https://nodejs.org) 18 or newer, and Chrome, Edge, Brave, Chromium or Firefox to make the PNGs. This repository is private, so your GitHub account needs access to it. For anyone without access, send them the ZIP.
+Claude Code and Codex need [Node.js](https://nodejs.org) 18 or newer, and Chrome, Edge, Brave, Chromium or Firefox to make the PNGs. You don't need a GitHub account.
 
 ### Claude Code
 
@@ -171,7 +171,7 @@ kalender.html                       the calendar, when exported to share
 
 ## For maintainers
 
-This repository holds the built package only. The sources live in `iqzap/ig-template`, so don't edit the files here: the next release overwrites them.
+This repository holds the built package only. The sources live in `iqzap/ig-template`, which is private, so don't edit the files here: the next release overwrites them.
 
 To release from a folder that contains both repositories:
 
@@ -184,3 +184,4 @@ To release from a folder that contains both repositories:
 | `iqb-post/` | The plugin, with one folder per skill in `skills/` |
 | `zip/` | ZIPs to upload to claude.ai or ChatGPT |
 | `docs/` | Images for this guide |
+| `THIRD-PARTY-NOTICES.txt` | Licenses of the bundled fonts and libraries |
